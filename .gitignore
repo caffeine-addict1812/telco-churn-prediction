@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.egg-info/
+
+# generated stuff, run the scripts to recreate these
+outputs/*.db
+outputs/*.joblib
+outputs/sql_analysis_output.txt
